@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1e3c2f, #2a5e48);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #333;
+}
+
+.screen {
+  background: #ffffffd9;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  text-align: center;
+  width: 90%;
+  max-width: 480px;
+  transition: all 0.5s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  background: #8BC34A;
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1.1em;
+  margin-top: 20px;
+  transition: background 0.3s;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.image-container {
+  margin-top: 10px;
+}
+
+.image-container img {
+  width: 100%;
+  max-height: 250px;
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.caption {
+  font-size: 0.95em;
+  margin-top: 10px;
+  font-style: italic;
+  color: #444;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.green-btn {
+  background: #4CAF50;
+}
+
+.green-btn:hover{
+  background: #58ce5c;
+}
+
+.nah-btn {
+  background: #F44336;
+}
+
+.nah-btn:hover{
+  background: #ff574b;
+}
+
+.feedback {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.feedback.correct {
+  background: rgba(76, 175, 80, 0.2);
+  color: #2e7d32;
+  animation: leaves 1s ease;
+}
+
+.feedback.wrong {
+  background: rgba(244, 67, 54, 0.2);
+  color: #b71c1c;
+  animation: smoke 1s ease;
+}
+
+@keyframes leaves {
+  0% { transform: scale(0.9); opacity: 0.5; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes smoke {
+  0% { opacity: 0.3; }
+  100% { opacity: 1; }
+}

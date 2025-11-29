@@ -1,0 +1,168 @@
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+/* === BASE === */
+body {
+  font-family: "Montserrat", sans-serif;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* === MATERI / EDUCATION SECTION === */
+.materi-section {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2b7a4b, #1e3c2f);
+  color: #ffffff;
+  padding: 100px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* background layers */
+.materi-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.materi-particles {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.materi-shapes {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.materi-shapes .shape {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  animation: floatY 6s ease-in-out infinite alternate;
+}
+
+@keyframes floatY {
+  0% { transform: translateY(0px) rotate(0deg); }
+  100% { transform: translateY(-20px) rotate(180deg); }
+}
+
+/* content */
+.materi-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.materi-content h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.materi-content .subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+  margin-bottom: 60px;
+  color: #b2ffd6;
+}
+
+/* === GRID KATEGORI === */
+.kategori {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 kolom di desktop */
+  gap: 30px;
+  justify-items: center;
+  align-items: stretch;
+}
+
+/* Responsif: 2 kolom tablet, 1 kolom HP */
+@media (max-width: 1024px) {
+  .kategori {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .kategori {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Card Style */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  width: 100%;
+  max-width: 280px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.card i {
+  font-size: 3rem;
+  color: #b2ffd6;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  color: #00ffb3;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+
+.card p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #f0f0f0;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #00ffb3;
+  color: #1b1b1b;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 255, 179, 0.4);
+}
+
+.card a:hover {
+  background-color: #b2ffd6;
+  transform: scale(1.05);
+}
+

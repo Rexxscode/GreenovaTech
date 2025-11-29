@@ -1,0 +1,171 @@
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+/* === BASE === */
+body {
+  font-family: "Montserrat", sans-serif;
+  color: #333;
+  min-height: 100vh;
+}
+
+
+/* === GAMES SECTION === */
+.games-section {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2b7a4b, #1e3c2f);
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+
+.games-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.games-particles {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.games-shapes .shape {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  animation: floatY 6s ease-in-out infinite alternate;
+}
+
+@keyframes floatY {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(-20px) rotate(180deg); }
+}
+
+/* === CONTENT === */
+.games-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.games-content i {
+  font-size: 3rem;
+  color: #98ffe0;
+  margin-bottom: 20px;
+}
+
+
+
+.games-content h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.games-content p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #e8f5e9;
+  margin-bottom: 60px;
+}
+
+/* === GAME CARDS (VERTICAL) === */
+.games-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.game-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, background 0.3s ease;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.game-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.game-icon {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.game-card h3 {
+  font-family: 'Poppins', sans-serif;
+  color: #b2ffd6;
+  font-weight: 600;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.game-card p {
+  font-family: 'Montserrat', sans-serif;
+  color: #f0f0f0;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.game-btn {
+  display: inline-block;
+  background: #00ffb3;
+  color: #1b1b1b;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(0, 255, 179, 0.4);
+}
+
+.game-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(0, 255, 179, 0.7);
+}
+
+/* === FADE-IN === */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .games-content h2 {
+    font-size: 2rem;
+  }
+  .game-card {
+    width: 100%;
+    padding: 25px;
+  }
+}
+

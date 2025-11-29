@@ -1,0 +1,184 @@
+/* ====================== HOME SECTION STYLE ====================== */
+.home-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2b7a4b, #1e3c2f);
+  color: white;
+  overflow: hidden;
+  padding: 80px 40px;
+  text-align: left;
+}
+
+.eco-gradient {
+  color: #00ffb3; /* hijau neon */
+  text-shadow: 0 0 15px rgba(0, 255, 179, 0.5);
+}
+
+
+
+/* Partikel canvas */
+.home-particles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Floating shapes */
+.shapes-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.floating-shape {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  position: absolute;
+  animation: floatY 6s ease-in-out infinite alternate;
+}
+
+@keyframes floatY {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(-20px) rotate(180deg);
+  }
+}
+
+/* ====================== CONTENT ====================== */
+.home-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+  z-index: 5;
+  max-width: 1200px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* Kiri: teks */
+.home-text {
+  flex: 1;
+  min-width: 300px;
+  animation: fadeInLeft 1s ease forwards;
+  opacity: 0;
+}
+
+.hero-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 0 15px rgba(0, 255, 179, 0.5);
+  margin-bottom: 15px;
+}
+
+.hero-subtitle {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #e8e8e8;
+  max-width: 500px;
+  margin-bottom: 25px;
+}
+
+/* Animasi masuk */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Ikon sosial */
+.social-icons {
+  display: flex;
+  gap: 20px;
+}
+
+i {
+  font-size: 1rem;
+  color: white;
+  text-decoration: none;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+i:hover {
+  transform: scale(1.2);
+  color: #00ffb3;
+}
+
+/* Kanan: logo */
+.home-logo {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+  animation: fadeInRight 1s ease forwards;
+  opacity: 0;
+}
+
+.logos-img {
+  width: 450px;
+  max-width: 100%;
+  filter: drop-shadow(0 0 20px rgba(0, 255, 179, 0.4));
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 30px rgba(0, 255, 179, 0.8));
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ====================== RESPONSIVE ====================== */
+@media (max-width: 768px) {
+  .home-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home-logo {
+    order: -1; /* logo di atas */
+  }
+
+  .hero-title {
+    font-size: 2.4rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+    margin: 0 auto 25px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}

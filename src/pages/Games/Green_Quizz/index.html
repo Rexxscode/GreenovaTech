@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenQuiz | GreenovaTech</title>
+
+  <!-- FONT & STYLING -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/greenQuizz.css" />
+  <link rel="icon" type="image/png" href="src/img/LOGOS.png" />
+</head>
+<body>
+  <!-- BACKGROUND ANIMASI PARTIKEL -->
+  <canvas id="particle-bg"></canvas>
+
+  <!-- CONTAINER UTAMA -->
+  <div id="app"></div>
+
+  <!-- ==== HERO SECTION DIBUAT MELALUI JS ==== -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const app = document.getElementById("app");
+
+      // === HERO SECTION ===
+      const heroSection = document.createElement("section");
+      heroSection.id = "hero-section";
+      heroSection.className = "hero-section";
+
+      const title = document.createElement("h1");
+      title.textContent = "❓ GreenQuizz";
+
+      const description = document.createElement("p");
+      description.innerHTML = `
+        Uji seberapa hijau pemikiranmu tentang <b>lingkungan, energi terbarukan,</b>
+        dan <b>teknologi hijau!</b><br />
+        Siap untuk tantangan?
+      `;
+
+      const startBtn = document.createElement("button");
+      startBtn.id = "start-btn";
+      startBtn.textContent = "Mulai Kuis 🚀";
+
+      heroSection.appendChild(title);
+      heroSection.appendChild(description);
+      heroSection.appendChild(startBtn);
+      app.appendChild(heroSection);
+    });
+  </script>
+
+  <!-- === SCRIPT QUIZ === -->
+  <script src="src/greenQuizz.js"></script>
+</body>
+</html>

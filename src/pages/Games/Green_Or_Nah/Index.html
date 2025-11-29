@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenovaTech | Green or Nah?</title>
+  <link rel="stylesheet" href="src/style.css" />
+  <link rel="icon" type="image/png" href="src/img/LOGOS.png" />
+</head>
+<body class="greenornah-body">
+
+  <!-- Start Screen -->
+  <div class="screen" id="start-screen">
+    <h1>🌿 Green or Nah?</h1>
+    <p>Tentukan mana yang benar-benar hijau! 🌱<br>Setiap pilihanmu berpengaruh pada skor dan pengetahuanmu tentang lingkungan.</p>
+    <button id="start-btn">Mulai Main</button>
+  </div>
+
+  <!-- Instruction Screen -->
+  <div class="screen hidden" id="instruction-screen">
+    <h2>📘 Cara Bermain</h2>
+    <p>Lihat setiap gambar, lalu pilih apakah itu <strong>Green</strong> atau <strong>Nah</strong>(not).
+    Jawab dengan cepat — semakin cepat dan tepat, semakin tinggi skor kamu!</p>
+    <button id="play-btn">Mulai!</button>
+  </div>
+
+  <!-- Game Screen -->
+  <div class="screen hidden" id="game-screen">
+    <div class="hud">
+      <span id="timer">⏱️ 7</span>
+      <span id="score">Skor: 0</span>
+      <span id="round">Ronde 1/10</span>
+    </div>
+    <div class="image-container">
+      <img id="question-image" src="" alt="Aktivitas Lingkungan" />
+      <p id="image-caption" class="caption"></p>
+    </div>
+    <div class="buttons">
+      <button class="green-btn" id="green-btn">✅ Green</button>
+      <button class="nah-btn" id="nah-btn">❌ Nah</button>
+    </div>
+    <div class="feedback hidden" id="feedback"></div>
+  </div>
+
+  <!-- Result Screen -->
+  <div class="screen hidden" id="result-screen">
+    <h2>🌎 Hasil Akhir</h2>
+    <p id="final-score"></p>
+    <p id="category"></p>
+    <button id="restart-btn">Main Lagi</button>
+    <button id="back-btn">kembali ke home</button>
+  </div>
+
+  <script src="src/greenornah.js"></script>
+</body>
+</html>

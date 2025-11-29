@@ -1,0 +1,259 @@
+/* =========================
+   🌿 GLOBAL STYLE
+========================= */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+  background: linear-gradient(to bottom, #c8f7c5, #a8e6cf);
+  animation: fadeIn 1s ease-in forwards;
+}
+
+canvas#particle-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* =========================
+   🌱 HERO SECTION
+========================= */
+.hero-section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #e8f5e9;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.hero-section h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #00ffb3, #00e5ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 15px rgba(0, 255, 179, 0.4);
+  margin-bottom: 15px;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #d0f0c0;
+  animation: fadeInUp 1s ease forwards;
+}
+
+#start-btn {
+  padding: 12px 28px;
+  background: #43a047;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  animation: fadeInUp 1s ease forwards;
+  animation-delay: 0.6s;
+}
+
+#start-btn:hover {
+  background: #2e7d32;
+}
+
+/* =========================
+   ♻️ QUIZ SECTION
+========================= */
+.ecoquiz-section {
+  min-height: 100vh;
+  padding: 120px 5%;
+  text-align: center;
+  color: #e8f5e9;
+  position: relative;
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+}
+
+#quiz-container {
+  margin-top: 40px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 600px;
+  margin-inline: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+#question {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.option {
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid #66bb6a;
+  color: #e8f5e9;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  opacity: 0;
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.option:hover {
+  background: #43a047;
+  color: white;
+}
+
+.option.correct {
+  background: #4caf50 !important;
+  color: white !important;
+  border-color: #81c784;
+}
+
+.option.wrong {
+  background: #e53935 !important;
+  color: white !important;
+  border-color: #ff867c;
+}
+
+#next-btn {
+  margin-top: 25px;
+  padding: 10px 25px;
+  background: #43a047;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+#next-btn:hover {
+  background: #2e7d32;
+}
+
+#result {
+  margin-top: 25px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #c8f7c5;
+  animation: fadeIn 1s ease forwards;
+}
+
+.hidden {
+  display: none;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 40px;
+  color: #c8f7c5;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  animation: fadeIn 1s ease forwards;
+}
+
+.back-btn:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* =========================
+   🌿 BACKGROUND FOOTER-STYLE UNTUK HERO + QUIZ
+   (NIGHT GREEN STYLE)
+========================= */
+.quiz-footer-bg {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #2b7a4b, #1e3c2f);
+  z-index: -2;
+  overflow: hidden;
+}
+
+.quiz-footer-shapes {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.quiz-footer-shape {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  animation: floatSoft linear infinite;
+}
+
+@keyframes floatSoft {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(-25px) rotate(45deg);
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(0) rotate(90deg);
+    opacity: 0.8;
+  }
+}
+
+/* =========================
+   ✨ FADE ANIMATIONS
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Supaya hero dan quiz tampak menyatu */
+.hero-section,
+.ecoquiz-section {
+  background: transparent !important;
+}

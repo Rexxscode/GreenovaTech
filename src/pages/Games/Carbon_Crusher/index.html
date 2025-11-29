@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Carbon Crusher | EcoTech</title>
+  <link rel="stylesheet" href="src/carboncrusher.css" />
+  <link rel="icon" type="image/png" href="src/img/LOGOS.png" />
+</head>
+<body class="cc-body">
+  
+  <main class="cc-wrapper">
+    <header class="cc-header">
+      <h1>Carbon Crusher</h1>
+      <p class="cc-sub">jaga langit tetap biru! <br> hapuskan polusi udara yang menumpuk!</p>
+    </header>
+
+    <section id="game-area" class="game-area" aria-live="polite">
+      
+    </section>
+
+    <aside class="cc-hud">
+      <div class="hud-row">
+        <div>🏆 <span id="score">0</span></div>
+        <div>⚠️ Polusi: <span id="pollution">0</span>/<span id="maxPollution">5</span></div>
+        <div>⏱️ Waktu: <span id="elapsed">0</span>s</div>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn" class="btn primary">Start</button>
+        <button id="pauseBtn" class="btn" disabled>Pause</button>
+        <button id="restartBtn" class="btn" disabled>Restart</button>
+        <button id=""></button>
+      </div>
+    </aside>
+
+    <div id="overlay" class="cc-overlay hidden">
+      <div class="gameover-card">
+        <h2 id="go-title">Permainan Selesai</h2>
+        <p id="go-msg"></p>
+        <p id="go-score"></p>
+        <p id="go-fact" class="fact"></p>
+        <div class="go-actions">
+          <button id="playAgainBtn" class="btn primary">Main Lagi</button>
+          <a class="btn" href="../../../../index.html">Kembali Ke Homepage</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="src/carboncrusher.js"></script>
+</body>
+</html>

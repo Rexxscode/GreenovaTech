@@ -1,0 +1,194 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #2b7a4b, #1e3c2f);
+  color: #e8f5e9;
+}
+
+canvas#particle-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* HERO SECTION */
+.hero-section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  backdrop-filter: blur(5px);
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.hero-section h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #00ffb3, #00e5ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 15px rgba(0, 255, 179, 0.4);
+  margin-bottom: 15px;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  color: #d0f0c0;
+  margin-bottom: 30px;
+}
+
+#start-btn {
+  padding: 12px 30px;
+  font-size: 1rem;
+  background: #43a047;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+#start-btn:hover {
+  background: #2e7d32;
+}
+
+/* GAME SECTION */
+.recyclerush-section {
+  padding: 100px 5%;
+  min-height: 100vh;
+  text-align: center;
+}
+
+#bins {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.bin {
+  width: 110px;
+  height: 110px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px dashed #a8f0c0;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e8f5e9;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.bin.hovered {
+  background: #43a047;
+  color: #fff;
+  border-style: solid;
+}
+
+/* ITEMS */
+#items {
+  margin-top: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+.item {
+  width: 70px;
+  height: 70px;
+  background: #ffffffc0;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  cursor: grab;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+.item:active {
+  transform: scale(1.1);
+  cursor: grabbing;
+}
+
+.mainLagi{
+  background-color: #43a047; /* hijau alami */
+  color: #ffffff;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.mainLagi:hover,
+#start-btn:hover {
+  background-color: #2e7d32; /* hijau lebih tua saat hover */
+  transform: translateY(-2px);
+}
+
+/* RESULT */
+#result {
+  margin-top: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 500px;
+  margin-inline: auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+}
+
+/* BACK BUTTON */
+.back-btn {
+  display: inline-block;
+  margin-top: 30px;
+  color: #c8f7c5;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.back-btn:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* ANIMASI FADE */
+.fade-element {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-element.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  #bins {
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+  }
+  .bin {
+    width: 80%;
+    height: 90px;
+  }
+}
